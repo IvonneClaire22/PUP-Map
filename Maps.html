@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="veiwport" content="width=device-width, initial scale=1.0">
+        <title>PUP Maps</title>
+        <link rel="icon" href="PUPlogo.png" type="image/png">
+    </head>
+    <script src="maps.css"></script>
+    <link rel="stylesheet" href="maps.css">
+    <body>
+        <div class="header">
+            <img src="PUPlogo.png" alt="PUP Logo"/>
+            <h1>POLYTECHNIC UNIVERSITY OF THE PHILIPPINES</h1>
+            <p>The Country's 1st PolytechnicU</p>
+            <div class="navbar">
+            <ul class="nav" id="nav">
+                <a href="#home">HOME</a>
+                <a href="#pupmaps">MAP</a>
+                <a href="#puphymn">HYMN</a>
+                <a href="#aboutpup">ABOUT US</a>
+        </ul>
+    </div>
+    </div>
+    <section id="home">
+          <div class="container">
+           <div class="card">
+               <img src="pupmap.gif" alt="Coffee">
+               <div class="intro">
+                   <h2><a href="#pupmaps">CAMPUS MAP</a></h2>
+                   <div class="dp">
+                   <p>Discover the real taste of <span>Coffee</span>.</p>
+                </div>
+               </div> 
+           </div>
+           <div class="card">
+               <img src="hymn.png" alt="Coffee">
+               <div class="intro">
+                   <h2><a href="#puphymn">UNIVERSITY HYMN</a></h2>
+                   <div class="dp">
+                    <p>Discover the real taste of <span>Coffee</span>.</p>
+                 </div>
+               </div> 
+           </div>
+           <div class="card">
+            <img src="PUPlogo.png" alt="Coffee">
+            <div class="intro">
+                <h2><a href="#puphymn">ABOUT US</a></h2>
+                <div class="dp">
+                    <p>Discover the real taste of <span>Coffee</span>.</p>
+                 </div>
+            </div> 
+        </div>
+        </div>
+    </section>
+        <section id="pupmaps">
+        <div class="header2">
+        <h1>Main Campus Map</h1>
+    </div>
+    <div class="mapdes">
+        <div class="mapimage">
+            <img src="map.gif" id="pupmap" alt="PUP Map" class="map" usemap="#PUPmap">
+        </div>
+        <map name="PUPmap">
+        <area shape="poly" coords="330,276,379,299,365,272,347,271,374,283,348,300,372,288,347,274,355,287" alt="Amphitheater"  
+        onmouseover="showAmphitheater()" onmouseout="hideAmphitheater()" title="Amphitheater">
+        <area shape="poly" coords="386,211,377,231,373,264,391,251,416,209,428,187,441,159,403,139,391,159,359,203" alt="Lagoon"  
+        onmouseover="showLagoon()" onmouseout="hideLagoon()" title="Lagoon">  
+        <area shape="rect" coords="249,238,172,153"
+        onmouseover="showCharlie()" onmouseout="hideCharlie()" title="Charlie del Rosario Student Development Center">
+
+    </map>
+    <div class="overlay" id="overlay">
+    <img id="Amphitheater" src="Amphitheater.jpg">
+    <br>
+    <label for="Amphitheater" > &mdash;AMPHITHEATER&mdash;<br>
+        The Tanghalang PUP is a proscenium theatre with a<br>
+        650-seating capacity of balcony and orchestra spaces.
+    </label>
+</div>
+<div class="overlay2" id="overlay2">
+    <img id="Lagoon" src="Lagoon.jpeg">
+    <br>
+    <label for="Lagoon" > &mdash;LAGOON&mdash;<br>
+        The PUP (Polytechnic University of the Philippines) Lagoon, <br>
+        was a mossy creek with trees around and birds chirping.
+</div>
+<div class="overlay3" id="overlay3">
+    <img id="Charlie" src="Charlie del Rosario Student Development Center.jpg">
+    <br>
+    <label for="Charlie" > &mdash;Charlie del Rosario Student Development Center&mdash;<br>
+        The official students' public information and complaint center of the <br>
+        Polytechnic University of the Philippines
+</div>
+<div class="overlay4" id="overlay4">
+    <img id="FlagPole" src="Flag Pole.jpg">
+    <br>
+    <label for="Charlie" > &mdash;FLAG POLE&mdash;<br>
+        The official students' public information and complaint center of the <br>
+        Polytechnic University of the Philippines
+</div>
+    </div>
+<script>
+function showAmphitheater(){
+
+var amp= document.getElementById("overlay")
+ overlay.style.display= "block"; 
+}
+
+function hideAmphitheater() {
+
+var lagoverlay= document.getElementById("overlay"); 
+overlay.style.display = "none"; }
+
+function showLagoon(){
+
+var lagoon= document.getElementById("overlay2")
+ overlay2.style.display= "block"; 
+}
+
+function hideLagoon() {
+
+var lagoverlay= document.getElementById("overlay2"); 
+overlay2.style.display = "none"; }
+
+function showCharlie(){
+
+var lagoon= document.getElementById("overlay3")
+ overlay3.style.display= "block"; 
+}
+
+function hideCharlie() {
+
+var lagoverlay= document.getElementById("overlay3"); 
+overlay3.style.display = "none"; }
+</script>
+    </section>
+    <section id="puphymn">
+            <div class="body">
+                <div class="header3">
+                <h1><strong>PUP Hymn</strong></h1>
+            </div>
+                <div class="box">
+                    <div class="main">
+                <marquee id="mymarq"width="100%" height="350px" scrollamount = "1" direction = "up" >
+                &nbsp;
+                <br>
+                &nbsp;
+                <br>
+                &nbsp;
+                <br>
+                &nbsp;
+                <br>
+                &nbsp;
+                <br>
+                
+                
+                
+                    Sintang Paaralan<br>
+                    Tanglaw ka ng bayan<br>
+                    Pandayan ng isip ng kabataan<br>
+                    Kami ay dumating nang salat sa yaman<br>
+                    Hanap na dunong ay iyong alay<br>
+                    Ang layunin mong makatao<br>
+                    Dinarangal ang Pilipino<br>
+                    Ang iyong aral, diwa, adhikang taglay<br>
+                    PUP, aming gabay<br>
+                    Paaralang dakila<br>
+                    PUP, pinagpala<br>
+                    Gagamitin ang karunungan<br>
+                    Mula sa iyo, para sa bayan<br>
+                    Ang iyong aral, diwa, adhikang taglay<br>
+                    PUP, aming gabay<br>
+                    Paaralang dakila<br>
+                    PUP, pinagpala<br></marquee>
+                </div>
+                </div>
+            </div>
+            <audio controls id="pupaud">
+                <source src="PUPHymn.mp3" type="audio/mpeg" >
+            </audio>
+    </section>
+    </body>
+    <footer>
+        <div class="footertext">
+        <p>Polytechnic University of the Philippines</p>
+    </div>
+    </footer>
+</html>

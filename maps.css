@@ -1,0 +1,211 @@
+html{
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Times New Roman';
+    margin: 0;
+    background: #E9E4D4;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    text-align: center;
+    color: #800;
+  
+
+}
+.header {
+    padding: 30px;
+    text-align: left;
+    background:linear-gradient(#800, gold, #E9E4D4);
+    color: white;
+    font-size: 11px;
+
+}
+.header img {
+    float: left;
+    width: 80px;
+    height: 80px;
+    
+}
+
+.header h1 {
+    position: relative;
+    top: 0px;
+    left: 30px;
+}
+.header p { 
+    position: relative;
+    top: -18px;
+    left: 30px;
+    font-size: 20px;
+}
+.navbar{
+    font-size: 20px;
+}
+.nav{
+    text-align: right; 
+}
+.nav a{
+    color: #800;
+    text-decoration: none;
+    margin: 20px;
+}
+.nav :hover{
+    text-decoration: underline;
+    font-weight: bolder;
+    color: #fff;
+}
+.header2{
+    text-align: center;
+    color: #fff;
+    background-color: #800;
+    padding:10px;
+}
+.header3{
+    color: #fff;
+    background: #800;
+    padding: 10px;
+}
+
+.container{
+    display:flex;
+    color: #fff;
+}
+.card{
+    height: 500px;
+    margin: 70px;
+    box-shadow: 5px 5px 20px #800;
+    overflow: hidden;
+}
+img{
+    height: 500px;
+    width: 350px;
+    border-radius: 3px;
+}
+.intro{
+    height: 70px;
+    width: 350px;
+    padding: 6px;
+    box-sizing: border-box;
+    position: absolute;
+    background:#800;
+    bottom: 240px;
+    transition: 2s ease-in;
+
+
+}
+
+h2{
+    margin: 10px;
+    font-size: 30px;
+}
+.intro a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.dp{
+    font-size: 20px;
+    margin: 20px;
+    visibility: hidden;
+    opacity: 0;
+
+}
+.card:hover{
+    cursor: pointer;
+
+}
+.card:hover .intro{
+    height: 200px;
+    bottom: 80px;
+    background: #800;
+}
+.card:hover .dp{
+    opacity: 1;
+    visibility:visible;
+
+}
+.card:hover img{
+    transform:scale(1.1) rotate(-3deg);
+}
+.box {
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 300px;
+    height: 350px;
+    padding: 20px;
+    border: 3px solid #800;
+    background-color: #fff;
+}
+.main {
+    text-align:center;
+    line-height: 2.5;
+} 
+.mapimage .map{
+   margin-top: 20px;
+   border-radius: 5px;
+   height: 539px;
+   width: 900px;
+
+}
+#pupmap {
+    border: 5px solid;
+    border-radius: 3px; position: relative;
+    }
+    
+    .mapdes{
+    position: relative;
+    }
+    .overlay{
+    display: none;
+    position: absolute;
+    top: 0%;
+    right: 3%;
+    }
+    
+    #Amphitheater{
+    margin-top: 30px;
+    width: 200x;
+    height: 180px;
+    border: 5px solid #800;
+    border-radius: 10px;
+    }
+    label{
+        color: #fff;
+        background: #800;
+    }
+    .overlay2{
+        display: none;
+        position: absolute;
+        top: 0%;
+        right: 3%;
+        }
+    #Lagoon{
+    margin-top: 30px;
+    width: 200x;
+    height: 180px;
+    border: 5px solid #800;
+    border-radius: 10px;
+    }
+    .overlay3{
+        display: none;
+        position: absolute;
+        top: 0%;
+        right: 3%;
+        }
+    #Charlie{
+    margin-top: 30px;
+    width: 200x;
+    height: 180px;
+    border: 5px solid #800;
+    border-radius: 10px;
+    }
+
+.footertext{
+    padding: 10px;
+    text-align: center;
+    background:#800;
+    color: white;
+    font-size: 12px;   
+}
